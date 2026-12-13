@@ -1,3 +1,7 @@
+just easy to look into website
+
+https://casebook-access-demo.onrender.com
+
 # Casebook — consent-based access management demo
 
 Casebook is a local academic prototype for account registration and **user-initiated 1:1 facial verification**. A person claims one specific account; the app compares the camera capture to that account’s previously enrolled descriptor. It does not search across users.
